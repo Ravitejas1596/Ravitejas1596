@@ -1,192 +1,76 @@
-<div align="center">
+![Raviteja Annam, Agentic AI Engineer and AI Architect. Agents act. Humans decide.](https://raw.githubusercontent.com/Raviteja-AI-architect/Ravitejas1596/ab39d5bdac8b5cee3488eb08d9497edd0a9b75e7/agents-act-humans-decide.png)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=200&section=header&text=Raviteja%20Annam&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Agentic%20AI%20Engineer%20%7C%20LangGraph%20%C2%B7%20RAG%20%C2%B7%20MCP%20%C2%B7%20LLMOps&descSize=18&descAlignY=60&descColor=94c4e8" />
+**AI Architect at Newbury Partners** · [Claude Certified Architect](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4) · San Jose, CA · Open to U.S. relocation
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Building+production+agentic+AI+systems+%40+Truist+Bank;Multi-Agent+%7C+RAG+%7C+MCP+%7C+LangGraph+%7C+LLMOps;7%2B+years+%E2%80%94+from+fraud+detection+to+LLM+pipelines;Ex-Razorpay+%7C+MS+CS+AI%2FML+%7C+GPA+3.9)](https://git.io/typing-svg)
+I build agents that can wait for a human decision and search systems that cite the records behind an answer. At Newbury, I work on staffing operations and enterprise search. Before that, I built lending tools at Truist and real-time payment systems at Razorpay.
 
-<br/>
+[Public projects](#project-gallery) · [Production work](#production-work) · [LinkedIn](https://www.linkedin.com/in/ravitejas1596) · [Email](mailto:ravitejas1596@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ravitejas1596-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ravitejas1596)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ravitejas1596.com-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://ravitejas1596.com)
-[![Email](https://img.shields.io/badge/Gmail-ravitejas1596-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravitejas1596@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Ravitejas1596&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS)](https://github.com/Ravitejas1596)
+## Project gallery
 
-</div>
+| Agents & applications | Finance & risk |
+| :--- | :--- |
+| [![GlioblastomaGPT repository][gbm-art]][gbm]<br>After my father’s diagnosis, I built a research companion that searches PubMed and clinical trial records using LangGraph, BM25 and BGE-M3. [Code][gbm] · [Demo][gbm-demo] | [![FinSight repository][fin-art]][fin]<br>Ask a question about NVIDIA’s 10-K. FinSight retrieves and reranks filing passages with FAISS and flags weak evidence for human review. [Code][fin] |
+| [![AgentPulse repository][pulse-art]][pulse]<br>Turns study notes into quizzes, schedules reviews with SM-2 spaced repetition and produces a weekly AI newsletter. [Code][pulse] · [Demo][pulse-demo] | [![Fraud Pattern Detector repository][fraud-art]][fraud]<br>Scores a transaction with XGBoost, shows which features drove the score and maps transactions that share identifiers. [Code][fraud] · [Demo][fraud-demo] |
+| [![CineEnglish repository][cine-art]][cine]<br>Find a film at your English level, learn words from the subtitles and practice with a personalized quiz. [Code][cine] · [Demo][cine-demo] | [![Credit Risk Engine repository][credit-art]][credit]<br>Explore a borrower’s calibrated probability of default and use SHAP to see which attributes moved the score. [Code][credit] · [Demo][credit-demo] |
 
----
+## Production work
 
-## 🧠 Who I Am
+### Newbury Partners · AI Architect
 
-```python
-raviteja = {
-    "role"       : "AI/ML Engineer @ Truist Bank  —  Agentic AI & LLM Infrastructure",
-    "prev"       : "Senior Data Scientist @ Razorpay  —  fraud · credit risk · payment routing",
-    "education"  : "M.S. Computer Science, AI/ML  —  Oklahoma City University | GPA 3.9",
-    "focus"      : ["Multi-Agent Systems", "RAG Pipelines", "MCP", "LLMOps"],
-    "building"   : "Production LangGraph agents with HITL, Ragas evals, LangSmith tracing",
-    "open_to"    : "Agentic AI Engineer  ·  LLM Engineer  ·  Senior ML Engineer",
-}
-```
+*Apr 2026 – present*
 
----
+**StaffingAgent.ai** handles **27+ types of timesheet, pay and billing exceptions** in Bullhorn ATS. I built two LangGraph agents with durable execution. PostgreSQL checkpoints let a case wait for a human reply and resume by webhook after a worker restart. Agent guardrails restrict writes to an audited allowlist and require independent confirmation for sensitive changes.
 
-## 🚀 Featured Projects
+**Newbury IQ** answers questions about meetings, emails and documents using only sources the user can access. I designed the permission-aware RAG pipeline, added query rewriting and corrective RAG, and evaluated retrieval changes before release. GraphRAG runs behind a feature flag.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+![Newbury IQ retrieval pipeline: pgvector and PostgreSQL full-text search feed reciprocal rank fusion. Cohere reranks the results on Amazon Bedrock before the answer cites its sources.](https://raw.githubusercontent.com/Raviteja-AI-architect/Ravitejas1596/ab39d5bdac8b5cee3488eb08d9497edd0a9b75e7/newbury-iq-retrieval.png)
 
-### 🧠 GlioblastomaGPT
-**Multi-Agent Medical Research Assistant**
+### Sheffield Financial, a division of Truist Bank · AI Engineer
 
-Built after my father's GBM diagnosis. 5 specialized LangGraph agents — Triage → Research → Clinical Trials → Drug Info → Emotional Support → Synthesizer — with HITL safety layer, custom GBM ontology (210 terms), hybrid BM25 + BGE-M3 retrieval.
+*Jan 2025 – Apr 2026*
 
-**Ragas faithfulness: 0.84 · Answer relevancy: 0.89**
+I built a LangGraph supervisor that managed context windows and delegated retrieval, risk assessment and response drafting to three agents. The supervisor–worker workflow cut query resolution time by **35%**. Our RAG pipeline made policy lookup **55% faster** across 10,000+ compliance documents. On 500+ reference questions evaluated with Ragas and LangSmith, faithfulness rose **12 points in eight weeks**.
 
-[![Repo](https://img.shields.io/badge/GitHub-glioblastoma--gpt-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/glioblastoma-gpt)
-[![Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://glioblastoma-gpt-v1.streamlit.app)
+### Razorpay · Senior Data & Machine Learning Engineer
 
-`LangGraph` `GPT-4o` `scispaCy` `BGE-M3` `BM25` `Pinecone` `Ragas`
+*Feb 2019 – Jul 2023*
 
-</td>
-<td width="50%" valign="top">
+I helped design a Kafka and Flink platform that processed **500 million events a day** at under 200 ms latency. Adaptive payment routing recovered about **$4.8M in annual GMV**, and fraud detection reduced chargeback losses by about **$2.1M per year**.
 
-### 📡 AgentPulse
-**Personalized Agentic AI Newsletter System**
+### MUV Technologies Ltd · Cloud Support Engineer
 
-6 FastMCP servers (GitHub Trends, arXiv, HackerNews, YouTube, Substack, User Memory) + 6 LangGraph agents. SM-2 spaced repetition for adaptive learning. Daily HTML email digest via SendGrid.
+*Jun 2017 – Jan 2019*
 
-**Fully autonomous — curates, learns, delivers**
+I automated operations for 50+ EC2 instances with Python and Bash and supported zero-downtime ERP and CRM migrations to AWS.
 
-[![Repo](https://img.shields.io/badge/GitHub-agentpulse-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/agentpulse)
-[![Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://agentpulse-personalai.streamlit.app)
+## Tools I work with
 
-`FastMCP` `LangGraph` `ChromaDB` `SQLite` `APScheduler` `SendGrid`
+![Python, PostgreSQL, FastAPI, AWS, Docker, Kubernetes and GitHub Actions][tool-icons]
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Agents and retrieval** · LangGraph · LangChain · Model Context Protocol (MCP) · pgvector · Pinecone  
+**Models and evaluation** · Claude · OpenAI · Amazon Bedrock · Ragas · LangSmith
 
-### 🔍 FinSight
-**Agentic Financial Analysis CLI**
+**M.S. in Computer Science**, AI/ML specialization · Oklahoma City University · GPA 3.9/4.0  
+**Claude Certified Architect** · Anthropic · [Verify credential](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4)
 
-RAG over 10-K/10-Q SEC filings with financial NER, earnings report parsing, and agentic query decomposition. Built to mirror Truist-style financial AI workflows.
+[gbm-art]: https://images.unsplash.com/photo-1579154204601-01588f351e67?w=760&h=200&fit=crop&bri=-28&txt=GlioblastomaGPT&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[fin-art]: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=760&h=200&fit=crop&bri=-28&txt=FinSight&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[pulse-art]: https://images.unsplash.com/photo-1455390582262-044cdead277a?w=760&h=200&fit=crop&bri=-28&txt=AgentPulse&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[fraud-art]: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=760&h=200&fit=crop&bri=-28&txt=Fraud%20Pattern%20Detector&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[cine-art]: https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=760&h=200&fit=crop&bri=-28&txt=CineEnglish&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[credit-art]: https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=760&h=200&fit=crop&bri=-28&txt=Credit%20Risk%20Engine&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
+[tool-icons]: https://skillicons.dev/icons?i=python,postgres,fastapi,aws,docker,kubernetes,githubactions&theme=dark
 
-[![Repo](https://img.shields.io/badge/GitHub-finsight-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/finsight)
+[gbm]: https://github.com/Ravitejas1596/glioblastoma-gpt
+[fin]: https://github.com/Ravitejas1596/finsight
+[pulse]: https://github.com/Ravitejas1596/agentpulse
+[fraud]: https://github.com/Ravitejas1596/fraud-pattern-detector
+[cine]: https://github.com/Ravitejas1596/CineEnglish
+[credit]: https://github.com/Ravitejas1596/credit-risk-engine
 
-`LangChain` `FAISS` `GPT-4o` `spaCy` `FastAPI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚨 Fraud Pattern Detector
-**Real-Time Fraud Detection + Explainability**
-
-XGBoost + GNN (PyTorch Geometric) ensemble on transaction graphs. 94% precision / 91% recall. SHAP explainability dashboard — mirrors the $2.1M chargeback reduction work at Razorpay.
-
-[![Repo](https://img.shields.io/badge/GitHub-fraud--pattern--detector-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/fraud-pattern-detector)
-[![Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/ravitejas1596/fraud-pattern-detector)
-
-`XGBoost` `PyTorch Geometric` `SHAP` `GNN` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💳 Credit Risk Engine
-**BNPL / Merchant Credit Scoring**
-
-XGBoost credit scoring pipeline with LIME + SHAP explainability dashboard. Mirrors Razorpay's +18% approval rate lift on merchant lending — fully interactive live demo.
-
-[![Repo](https://img.shields.io/badge/GitHub-credit--risk--engine-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/credit-risk-engine)
-[![Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/ravitejas1596/credit-risk-engine)
-
-`XGBoost` `LIME` `SHAP` `SageMaker` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎬 CineEnglish
-**Movie-Based English Learning Recommender**
-
-NLP-powered linguistic difficulty scoring engine. Recommends films matched to your language level and builds a personalized curriculum from Hollywood content.
-
-[![Repo](https://img.shields.io/badge/GitHub-CineEnglish-181717?style=flat-square&logo=github)](https://github.com/Ravitejas1596/CineEnglish)
-[![Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://cineenglish-movierecommender.streamlit.app)
-
-`NLP` `Sentence Transformers` `Scikit-learn` `Streamlit`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Agentic AI & LLMs**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Anthropic-Claude-D97757?style=flat-square)
-![AWS Bedrock](https://img.shields.io/badge/AWS-Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![FastMCP](https://img.shields.io/badge/FastMCP-MCP%20Servers-0ea5e9?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-Vector%20DB-1B2D6B?style=flat-square)
-![Ragas](https://img.shields.io/badge/Ragas-LLM%20Eval-22c55e?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-Tracing-f97316?style=flat-square)
-
-**ML & Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-Explainability-7c3aed?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-
-**Cloud & MLOps**
-
-![AWS](https://img.shields.io/badge/AWS-SageMaker%20%7C%20EKS%20%7C%20Lambda-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ravitejas1596&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&icon_color=0ea5e9&text_color=c9d1d9&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravitejas1596&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&text_color=c9d1d9&langs_count=8" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Ravitejas1596&theme=tokyonight&hide_border=true&background=0d1117&ring=0ea5e9&fire=f97316&currStreakLabel=0ea5e9" />
-
-</div>
-
----
-
-## 🏆 Experience Highlights
-
-| | Company | Role | Impact |
-|---|---|---|---|
-| 🏦 | **Truist Bank** *(Jan 2025–Present)* | AI/ML Engineer — Agentic AI & LLM Infra | RAG over 10K+ docs · Multi-agent LangGraph · MCP adopted by 6+ teams · 99.7% uptime |
-| 💳 | **Razorpay** *(Feb 2019–Jul 2023)* | Senior Data Scientist — ML Platform & Risk | ~$2.1M chargeback reduction · ~$4.8M GMV recovered · 0.5B daily events sub-200ms |
-| ☁️ | **MUV Technologies** *(Jun 2017–Jan 2019)* | Cloud Support Engineer | 50+ AWS EC2 instances · Zero-downtime ERP/CRM migrations |
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a5f,100:0f172a&height=120&section=footer&text=Open%20to%20Agentic%20AI%20%7C%20LLM%20%7C%20Senior%20ML%20Engineer%20roles&fontSize=16&fontColor=94c4e8&fontAlignY=65" />
-
-</div>
+[gbm-demo]: https://glioblastoma-gpt-v1.streamlit.app
+[pulse-demo]: https://agentpulse-personalai.streamlit.app
+[fraud-demo]: https://huggingface.co/spaces/ravitejas1596/fraud-pattern-detector
+[cine-demo]: https://cineenglish-movierecommender.streamlit.app
+[credit-demo]: https://huggingface.co/spaces/ravitejas1596/credit-risk-engine
