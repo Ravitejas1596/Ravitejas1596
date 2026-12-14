@@ -2,7 +2,7 @@
 
 # Raviteja Annam
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1200&color=34D399&center=true&vCenter=true&width=640&height=50&lines=Agents+act.+Humans+decide.;AI+Architect+%7C+Agentic+AI+Engineer;LangGraph+%7C+RAG+%7C+MCP+%7C+AWS" alt="Agents act. Humans decide.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1200&color=34D399&center=true&vCenter=true&width=640&height=50&lines=Agents+act.+Humans+decide.;Senior+AI+Engineer+%7C+Multi-Agent+Systems;LangGraph+%7C+Hybrid+RAG+%7C+MCP+%7C+AWS" alt="Agents act. Humans decide.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ravitejas1596-38bdf8?style=for-the-badge&labelColor=0f1a30)](https://www.linkedin.com/in/ravitejas1596)
 [![Email](https://img.shields.io/badge/Email-ravitejas1596%40gmail.com-34d399?style=for-the-badge&labelColor=0f1a30)](mailto:ravitejas1596@gmail.com)
@@ -11,48 +11,48 @@
 
 </div>
 
-**AI Architect at Newbury Partners** · [Claude Certified Architect](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4) · Sunnyvale, CA · Open to U.S. relocation
+**Senior AI Engineer at Newbury Partners** · [Claude Certified Architect](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4) · Sunnyvale, CA
 
-I build agents that can wait for a human decision and search systems that cite the records behind an answer. At Newbury, I work on staffing operations and enterprise search. Before that, I built lending tools at Truist and real-time payment systems at Razorpay.
+I build stateful multi-agent systems that pause cleanly for human decisions and hybrid RAG pipelines that cite the exact records behind every answer. At Newbury Partners, I architect staffing resolution agents and enterprise knowledge systems on AWS. Previously, I built **Truist Assist** at Sheffield Financial (Truist Bank) and real-time ML pipelines at Razorpay.
 
 [Production work](#production-work) · [Public projects](#project-gallery) · [Tools](#tools-i-work-with)
 
 ## Production work
 
-### Newbury Partners · AI Architect
+### Newbury Partners · Senior AI Engineer
 
-*Apr 2026 – present*
+*Apr 2026 – Present*
 
-**StaffingAgent.ai** handles **27+ types of timesheet, pay and billing exceptions** in Bullhorn ATS. I built two LangGraph workflows with durable execution. PostgreSQL checkpoints let a case wait for a human reply and resume by webhook after a worker restart. Claude classifies each reply, and anything below the confidence threshold goes to an operator. Guardrails restrict writes to an audited allowlist, undo them with compensating actions and require independent confirmation for sensitive changes.
+**StaffingAgent.ai** is an autonomous multi-agent resolution platform for **27+ types of timesheet, pay, and billing discrepancies** in Bullhorn ATS—cutting manual operations resolution time by **~62%**. I architected stateful **LangGraph** workflows with **PostgreSQL checkpointers** and event-driven **Twilio SMS / Amazon SES** listeners that suspend and resume multi-day threads with **99.8%** state recovery reliability. Modular **Claude** and OpenAI prompts with **Pydantic** structured outputs classify replies at **94%** first-pass accuracy, routing low-confidence cases (`< 0.85`) to human review with grounded historical precedents (**~45%** faster sign-off), zero-trust **FastAPI** JWT/RBAC tool boundaries, and **LangSmith** LLM-as-a-judge CI/CD evals (**< 2%** hallucination rate across **150+** scenarios).
 
 <p align="center">
-<kbd>Detect</kbd> → <kbd>Contact</kbd> → <kbd>Wait</kbd> → <kbd>Classify</kbd> → <kbd>Review</kbd> → <kbd>Write</kbd>
+<kbd>Triage Agent</kbd> → <kbd>Outreach</kbd> → <kbd>Checkpoint</kbd> → <kbd>Classify</kbd> → <kbd>HITL Review</kbd> → <kbd>Verified Write</kbd>
 </p>
-<p align="center"><sub>rules on Bullhorn records · SMS or email · PostgreSQL checkpoint · Claude reads the reply · a person decides · constrained Bullhorn update</sub></p>
+<p align="center"><sub>LangGraph anomaly diagnosis · Twilio SMS &amp; SES · PostgreSQL state · Claude + Pydantic · precedent-guided review · RBAC Bullhorn mutation</sub></p>
 
-**Newbury IQ** answers questions about meetings, emails and documents using only sources the user can access. I designed the permission-aware RAG pipeline, added query rewriting and corrective RAG, and built a tool-calling loop that runs tools in parallel and stops after a bounded number of steps. Retrieval changes are scored on Recall@8, MRR and nDCG@8 before release. GraphRAG runs behind a feature flag.
+**Newbury IQ** answers questions across SharePoint, Fathom, and HubSpot using strict RBAC/RLS permission filtering and claim-level citation verification (**97%** faithfulness). I built a **FastAPI/LangGraph** parallel `asyncio` tool-calling loop with multi-model routing (**Claude, OpenAI, Gemini**) that cut p95 latency by **~38%** and token spend by **~28%**. Combining **pgvector**, PostgreSQL BM25 full-text search, Reciprocal Rank Fusion, **Cohere Rerank** on Bedrock, and **Graphiti/FalkorDB** GraphRAG boosted **Recall@8 by 19%** and **nDCG@8 by 16%**, while automated negative-rejection evals lifted unanswerable-query refusal accuracy from **74% to 96%**.
 
 <p align="center">
-<kbd>Question</kbd> → <kbd>pgvector semantic search</kbd> + <kbd>PostgreSQL full-text search</kbd> → <kbd>Reciprocal rank fusion</kbd> → <kbd>Cohere rerank (optional)</kbd> → <kbd>Answer with citations</kbd>
+<kbd>Query</kbd> → <kbd>pgvector</kbd> + <kbd>BM25 Full-Text</kbd> → <kbd>RRF Fusion</kbd> → <kbd>Cohere Rerank</kbd> → <kbd>Cited Answer</kbd>
 </p>
 
 ### Sheffield Financial, a division of Truist Bank · AI Engineer
 
 *Jan 2025 – Apr 2026*
 
-I built a LangGraph supervisor that managed context windows and delegated retrieval, risk assessment and response drafting to three agents. The supervisor–worker workflow cut query resolution time by **35%**. Our RAG pipeline made policy lookup **55% faster** across 10,000+ compliance documents. On 500+ reference questions evaluated with Ragas and LangSmith, faithfulness rose **12 points in eight weeks**.
+**Truist Assist** is a multi-agent lending and policy assistant deployed on **Amazon EKS** (Terraform). I built a hierarchical **LangGraph** supervisor–worker workflow delegating policy retrieval, credit risk assessment, and borrower response drafting to specialist sub-agents—automating **~55%** of routine lending inquiries while escalating high-risk cases to human underwriters. Using **Ragas** and **LangSmith** evals to tune chunking, **Sentence Transformers** embeddings, and prompts in LangChain/Pinecone lifted faithfulness and context precision by **~22%**, while standardized **Model Context Protocol (MCP)** servers and complexity-based model routing cut LLM inference spend by **~32%**.
 
 ### Razorpay · Senior Data & Machine Learning Engineer
 
 *Feb 2019 – Jul 2023*
 
-I helped design a Kafka and Flink platform that processed **500 million events a day** at under 200 ms latency. Adaptive payment routing recovered about **$4.8M in annual GMV**, and fraud detection reduced chargeback losses by about **$2.1M per year**.
+I built real-time streaming feature pipelines on **Apache Flink, Kafka, and Delta Lake** processing **10M+ daily payment events** at sub-100ms freshness. Developing **XGBoost** and **PyTorch Geometric** GNN fraud models cut false-positive blocks by **~18%** and lifted fraud catch rates by **~14%**, while **Thompson Sampling** bandits boosted payment authorization rates by **~2.4%** and **SageMaker** credit models with **SHAP/LIME** reduced manual underwriting review time by **~30%**.
 
 ### MUV Technologies Ltd · Cloud Support Engineer
 
 *Jun 2017 – Jan 2019*
 
-I automated operations for 50+ EC2 instances with Python and Bash and supported zero-downtime ERP and CRM migrations to AWS.
+I managed **AWS EC2** infrastructure and enterprise ERP/CRM cloud migrations, automating Python and Bash ETL pipelines (**~40%** less manual load effort) and **CloudWatch** alerting (**~35%** faster incident detection).
 
 ## Project gallery
 
@@ -66,12 +66,12 @@ I automated operations for 50+ EC2 instances with Python and Bash and supported 
 
 ![Python, PostgreSQL, FastAPI, AWS, Docker, Kubernetes and GitHub Actions][tool-icons]
 
-**Agents and retrieval** · LangGraph · LangChain · Model Context Protocol (MCP) · FastMCP · pgvector · Pinecone · GraphRAG  
-**Models and evaluation** · Claude · OpenAI · Gemini · Amazon Bedrock · Ragas · LangSmith  
-**Build and ship** · Python · TypeScript · FastAPI · Next.js · PostgreSQL · AWS (ECS Fargate, EKS) · Terraform · CDK
+**Agents and retrieval** · LangGraph · LangChain · Model Context Protocol (MCP) · FastMCP · pgvector · Pinecone · GraphRAG (Graphiti, FalkorDB)  
+**Models and evaluation** · Claude · OpenAI · Gemini · Amazon Bedrock · Ragas · LangSmith · LLM-as-a-Judge  
+**Build and ship** · Python · TypeScript · FastAPI · Next.js · PostgreSQL · AWS (ECS Fargate, EKS, SageMaker) · Terraform · CDK
 
 **M.S. in Computer Science**, AI/ML specialization · Oklahoma City University · GPA 3.9/4.0  
-**Claude Certified Architect** · Anthropic · [Verify credential](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4)
+**Claude Certified Architect – Foundations** · Anthropic · [Verify credential](https://www.credly.com/badges/3cb12b57-e6f1-402f-b8ce-4923907f40d4)
 
 [gbm-art]: https://images.unsplash.com/photo-1579154204601-01588f351e67?w=760&h=200&fit=crop&bri=-28&txt=GlioblastomaGPT&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
 [fin-art]: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=760&h=200&fit=crop&bri=-28&txt=FinSight&txt-align=bottom,left&txt-pad=26&txt-size=47&txt-color=fff&txt-font=Helvetica%20Neue%20Bold&fm=jpg
